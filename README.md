@@ -147,7 +147,7 @@ console.log("Meow, world!");
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/xoxohigh/xoxohigh/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake">
+<img src="https://raw.githubusercontent.com/xoxohigh/xoxohigh/ef5c3eafd6daac36e29e1a142682479757cf59c7/github-contribution-grid-snake-dark.svg" alt="Contribution snake">
 
 </div>
 
